@@ -1,0 +1,99 @@
+
+:root {
+  --rio-dark: #121D26;
+  --rio-gold: #DFB877;
+  --rio-gold-hover: #9E8354;
+  --rio-text: #0A1015;
+  --rio-light: #FCF8F1;
+}
+
+
+.navbar-rio {
+  background-color: var(--rio-dark);
+}
+
+.navbar-brand img {
+  max-height: 48px;
+}
+
+
+.hero-section {
+  min-height: 100vh;
+  background-image: url("../img/hero.png");
+  background-size: cover;
+  background-position: center;
+}
+
+
+.hero h1,
+.hero p {
+  color: var(--rio-text);
+}
+
+
+.btn-wssp {
+  background-color: var(--rio-gold);
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-wssp:hover {
+  background-color: var(--rio-gold-hover);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+
+.bg-light-rio {
+  background-color: var(--rio-light);
+}
+
+
+.card-small {
+  width: 21rem;
+}
+
+.card-large {
+  width: 35rem;
+}
+
+
+.footer-rio {
+  background-color: var(--rio-dark);
+}
+
+.footer-rio h5,
+.footer-rio p {
+  color: #fff;
+}
+
+
+
+/* NOSOTROS.HTML--CSS
+
+/* NAVBAR */
+.navbar-custom {
+  background-color: #121D26;
+}
+
+/* HERO EQUIPO */
+.hero-equipo {
+  min-height: 100vh;
+  background-image: url('../img/hero-2.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-title {
+  color: #0A1015;
+}
+
+/* CARDS CON ANCHO FIJO */
+.card-fixed {
+  width: 21rem;
+}
+
+
+
